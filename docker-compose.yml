@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  api:
+    build: ./backend
+    container_name: dq_api
+    env_file: .env
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - ./data:/app/data
+
+  ui:
+    build: ./frontend
+    container_name: dq_ui
+    env_file: .env
+    ports:
+      - "${UI_PORT:-8501}:8501"
+    depends_on:
+      - api
+

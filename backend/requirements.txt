@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+aiofiles
+requests
+PyPDF2
+python-docx
+scikit-learn
+numpy
+fsspec
+pdfkit
+reportlab
+python-dotenv
